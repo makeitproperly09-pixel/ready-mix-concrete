@@ -1,0 +1,65 @@
+[
+ {
+  "capability": "code (6 pages, layout, styles) - every file under src except image pointers is identical to the repo",
+  "source": "github: syedabdulwahab9/ready-mix-concrete (public clone)",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "images and logo: stored as real files in src/assets (owner asked for images in the code)",
+  "source": "github repo src/assets (real files, copied byte for byte)",
+  "outcome": "migrate",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "footer logo",
+  "source": "owner's uploaded logo (same as header logo)",
+  "outcome": "rebuilt as a light-lettering version for the dark footer",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "home hero photo (mixer_truck_silos.jpg)",
+  "source": "owner's request: simpler, clearer, professional company-and-trucks photo",
+  "outcome": "replaced with a new cleaner photo under the same file name (1536x1024)",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "8 unused image pointers in the repo (6 never imported, plus concrete_plant_light_desktop/mobile)",
+  "source": "repo src/assets",
+  "outcome": "not copied (no page uses them; bytes not downloadable)",
+  "status": "accepted",
+  "next_action": "none"
+ },
+ {
+  "capability": "schema, records, auth, authorization",
+  "source": "none detected",
+  "outcome": "absent",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "external providers, webhooks, schedules, secrets",
+  "source": "none detected (Google Fonts, Google Maps link, mailto links only)",
+  "outcome": "preserve",
+  "status": "verified",
+  "next_action": "none"
+ },
+ {
+  "capability": "contact details",
+  "source": "src/lib/site.ts",
+  "outcome": "migrated: two phone numbers and email with tap-to-call and tap-to-mail links",
+  "status": "verified",
+  "next_action": "none (working hours are still a placeholder in the source)"
+ },
+ {
+  "capability": "verification",
+  "source": "-",
+  "outcome": "build OK; all 6 pages opened in a browser at desktop and phone width with no broken images",
+  "status": "verified",
+  "next_action": "none"
+ }
+]
