@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Clock, Gem, Handshake, Mail, MapPin, Phone, Quote } from "lucide-react";
 import heroBg from "@/assets/mixer_truck_silos.jpg";
+import heroWide from "@/assets/mixer_truck_silos_wide.jpg";
 import pour from "@/assets/pour.jpg";
 import lab from "@/assets/lab.jpg";
 import slab from "@/assets/slab.jpg";
@@ -78,12 +79,12 @@ function Index() {
           </div>
           <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-[50%] lg:[clip-path:polygon(28%_0,100%_0,100%_100%,0_100%)]">
             <img
-              src={heroBg}
-              alt="Shree Rama transit mixer truck in front of the cement silos at the batching plant"
+              src={heroWide}
+              alt="Shree Rama transit mixer trucks lined up in front of the cement silos at the batching plant"
               fetchPriority="high"
-              width={1472}
-              height={1104}
-              className="hero-fade hidden size-full object-cover object-[72%_60%] lg:block"
+              width={1142}
+              height={914}
+              className="hero-fade hidden size-full object-cover object-[60%_100%] lg:block"
             />
           </div>
           <div className="container-x relative pt-11 pb-10 md:pt-20 md:pb-14 lg:max-w-none lg:px-[5%] lg:flex lg:min-h-[clamp(27rem,60svh,32rem)] lg:items-center lg:py-12">
