@@ -114,7 +114,7 @@ function Index() {
             aria-hidden="true"
             width={1472}
             height={1104}
-            className="hero-fade block aspect-[4/3] w-full object-contain lg:hidden"
+            className="hero-fade hero-blend -mt-14 block aspect-[4/3] w-full object-contain sm:-mt-20 lg:hidden"
           />
         </div>
 
