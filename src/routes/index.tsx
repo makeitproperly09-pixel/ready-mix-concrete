@@ -81,8 +81,8 @@ function Index() {
               src={heroBg}
               alt="Shree Rama transit mixer truck in front of the cement silos at the batching plant"
               fetchPriority="high"
-              width={1536}
-              height={1024}
+              width={1472}
+              height={1104}
               className="hero-fade hidden size-full object-cover object-[72%_60%] lg:block"
             />
           </div>
@@ -111,9 +111,9 @@ function Index() {
             src={heroBg}
             alt=""
             aria-hidden="true"
-            width={1536}
-            height={1024}
-            className="hero-fade block aspect-[3/2] w-full object-contain lg:hidden"
+            width={1472}
+            height={1104}
+            className="hero-fade block aspect-[4/3] w-full object-contain lg:hidden"
           />
         </div>
 
