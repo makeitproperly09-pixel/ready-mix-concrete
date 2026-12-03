@@ -238,7 +238,7 @@ function Index() {
       </section>
 
       {/* Completed projects */}
-      <section className="bg-sky-soft border-y border-border py-20 md:py-24">
+      <section className="border-y border-border bg-card py-20 md:py-24">
         <div className="container-x">
           <div className="reveal-up grid gap-6 lg:grid-cols-2 lg:items-end">
             <div><Eyebrow>Completed projects</Eyebrow><h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight text-primary">Many projects completed, many more to come.</h2></div>
@@ -246,13 +246,13 @@ function Index() {
           </div>
           <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
             {[{ i: slab, t: "Commercial slabs" }, { i: pour, t: "Foundations" }, { i: skyline, t: "High-rise frames" }, { i: fleet, t: "Large pours" }].map((g) => (
-              <figure key={g.t} className="reveal-up group overflow-hidden rounded-2xl border border-border bg-card shadow-soft">
-                <div className="overflow-hidden"><img src={g.i} alt={g.t} loading="lazy" className="aspect-[4/5] w-full object-cover transition duration-700 ease-out group-hover:scale-105" /></div>
-                <figcaption className="flex items-center gap-2.5 px-4 py-3.5 font-display text-sm font-semibold text-primary md:px-5 md:py-4 md:text-base"><span className="h-4 w-0.5 shrink-0 rounded-full bg-accent" />{g.t}</figcaption>
+              <figure key={g.t} className="reveal-up group overflow-hidden rounded-lg border border-border bg-card">
+                <div className="overflow-hidden"><img src={g.i} alt={g.t} loading="lazy" className="aspect-[4/3] w-full object-cover md:aspect-[4/5]" /></div>
+                <figcaption className="border-t border-border px-4 py-3 text-sm font-semibold text-primary md:px-5 md:py-3.5">{g.t}</figcaption>
               </figure>
             ))}
           </div>
-          <div className="reveal-up mt-10"><Link to="/projects" className="btn btn-dark">View Project Gallery <ArrowRight className="size-4" /></Link></div>
+          <div className="reveal-up mt-10"><Link to="/projects" className="btn btn-outline">View Project Gallery <ArrowRight className="size-4" /></Link></div>
         </div>
       </section>
 
