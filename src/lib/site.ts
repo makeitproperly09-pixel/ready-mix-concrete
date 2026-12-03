@@ -1,10 +1,11 @@
 export const locationUrl = "https://maps.app.goo.gl/ba3wXxF43EkhN5uk6?g_st=ac";
 
-// Owner-supplied phone numbers and email; working hours are still a placeholder.
+// Owner-supplied phone numbers, email and hours (open round the clock, every day).
 export const contact = {
   phones: ["+91 95813 11155", "+91 95814 11155"],
   email: "sales@shreeramarmc.com",
-  hours: "Mon – Sat, 8:00 AM – 7:00 PM",
+  hours: "Open 24 hours, 7 days a week",
+  hoursNote: "Our team is available round the clock. Call us at any hour, day or night, for orders, dispatch and site support.",
   gst: "36AEVFS4408K1ZD",
 };
 

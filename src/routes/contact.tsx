@@ -47,7 +47,10 @@ function Contact() {
           </div>
           <div className="grid gap-4 py-7 sm:grid-cols-[11rem_1fr]">
             <dt className={label}><span className="h-5 w-0.5 bg-accent" />Working hours</dt>
-            <dd className="text-lg text-foreground">{contact.hours}</dd>
+            <dd>
+              <p className="font-display text-xl font-semibold text-primary md:text-2xl">{contact.hours}</p>
+              <p className="mt-2 max-w-md leading-relaxed text-muted-foreground">{contact.hoursNote}</p>
+            </dd>
           </div>
         </dl>
       </section>

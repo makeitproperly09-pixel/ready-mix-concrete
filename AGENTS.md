@@ -40,3 +40,4 @@ use the editor.
 - The footer uses its own dark-background logo file (the header logo with its dark lettering turned white) with the logo-3d utility; the header logo stays the original with no effects, because the owner wants depth only on the dark footer.
 - The moving truck band (src/components/site/TruckBand.tsx) is an inline SVG animated with the truck-* utilities in src/styles.css, with a still fallback for reduced motion — no video or JS timers, so it stays light on every device.
 - Mix-design figures and supply terms shown with the quote details live in src/lib/site.ts (mixDesign, supplyTerms); no prices or rates are published, because the owner wants them kept off the site.
+- The hero background (--gradient-hero in src/styles.css) is a soft warm-to-sky tint that fades into the photo sky, because the owner found plain grey dull; keep it light, never dark.
