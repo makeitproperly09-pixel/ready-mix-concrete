@@ -238,21 +238,21 @@ function Index() {
       </section>
 
       {/* Completed projects */}
-      <section className="bg-primary py-20 text-primary-foreground md:py-24">
+      <section className="bg-sky-soft border-y border-border py-20 md:py-24">
         <div className="container-x">
-          <div className="grid gap-6 lg:grid-cols-2 lg:items-end">
-            <div><Eyebrow>Completed projects</Eyebrow><h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight">Many projects completed, many more to come.</h2></div>
-            <p className="leading-relaxed opacity-85">Our concrete stands in foundations, floor slabs, multi-storey frames and roads across the region. Each project has strengthened our experience in planning pours of every size and complexity.</p>
+          <div className="reveal-up grid gap-6 lg:grid-cols-2 lg:items-end">
+            <div><Eyebrow>Completed projects</Eyebrow><h2 className="mt-4 text-[clamp(2rem,4.5vw,3rem)] font-bold leading-tight text-primary">Many projects completed, many more to come.</h2></div>
+            <p className="leading-relaxed text-muted-foreground">Our concrete stands in foundations, floor slabs, multi-storey frames and roads across the region. Each project has strengthened our experience in planning pours of every size and complexity.</p>
           </div>
-          <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4">
+          <div className="mt-12 grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-6">
             {[{ i: slab, t: "Commercial slabs" }, { i: pour, t: "Foundations" }, { i: skyline, t: "High-rise frames" }, { i: fleet, t: "Large pours" }].map((g) => (
-              <figure key={g.t} className="group relative overflow-hidden rounded-[1.75rem]">
-                <img src={g.i} alt={g.t} loading="lazy" className="aspect-[3/4] w-full object-cover transition duration-500 group-hover:scale-105" />
-                <figcaption className="absolute inset-x-0 bottom-0 bg-linear-to-t from-primary/95 to-transparent p-4 font-display font-semibold md:p-5 md:text-lg">{g.t}</figcaption>
+              <figure key={g.t} className="reveal-up group overflow-hidden rounded-2xl border border-border bg-card shadow-soft">
+                <div className="overflow-hidden"><img src={g.i} alt={g.t} loading="lazy" className="aspect-[4/5] w-full object-cover transition duration-700 ease-out group-hover:scale-105" /></div>
+                <figcaption className="flex items-center gap-2.5 px-4 py-3.5 font-display text-sm font-semibold text-primary md:px-5 md:py-4 md:text-base"><span className="h-4 w-0.5 shrink-0 rounded-full bg-accent" />{g.t}</figcaption>
               </figure>
             ))}
           </div>
-          <Link to="/projects" className="btn btn-accent mt-10">View Project Gallery <ArrowRight className="size-4" /></Link>
+          <div className="reveal-up mt-10"><Link to="/projects" className="btn btn-dark">View Project Gallery <ArrowRight className="size-4" /></Link></div>
         </div>
       </section>
 
