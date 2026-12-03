@@ -41,3 +41,4 @@ use the editor.
 - The moving truck band (src/components/site/TruckBand.tsx) is an inline SVG animated with the truck-* utilities in src/styles.css, with a still fallback for reduced motion — no video or JS timers, so it stays light on every device.
 - Mix-design figures and supply terms shown with the quote details live in src/lib/site.ts (mixDesign, supplyTerms); no prices or rates are published, because the owner wants them kept off the site.
 - The hero background (--gradient-hero in src/styles.css) is white fading to light sky blue that flows into the photo sky, because the owner found plain grey dull and rejected a yellow/warm tint; keep it light, never dark.
+- The hero corner detail is the hero-lines utility (fine diagonal navy lines fading out), because the owner rejected the orange concentric circles as unprofessional.

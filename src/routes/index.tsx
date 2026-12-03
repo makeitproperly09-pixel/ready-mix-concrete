@@ -73,10 +73,7 @@ function Index() {
           <div aria-hidden="true" className="hero-dots pointer-events-none absolute inset-0 -z-10 lg:hidden" />
           <div aria-hidden="true" className="hero-grid pointer-events-none absolute inset-0 -z-10 hidden lg:block" />
           <div aria-hidden="true" className="hero-grain pointer-events-none absolute inset-0 -z-10 hidden lg:block" />
-          <div aria-hidden="true" className="pointer-events-none absolute -top-24 -right-24 -z-10 size-64 rounded-full border border-accent/25 lg:top-auto lg:right-auto lg:-bottom-40 lg:-left-40 lg:size-96">
-            <span className="absolute inset-8 rounded-full border border-accent/20" />
-            <span className="absolute inset-16 rounded-full border border-accent/15" />
-          </div>
+          <div aria-hidden="true" className="hero-lines pointer-events-none absolute top-0 right-0 -z-10 size-72 lg:top-auto lg:right-auto lg:bottom-0 lg:left-0 lg:size-96 lg:rotate-180" />
           <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-[50%] lg:[clip-path:polygon(28%_0,100%_0,100%_100%,0_100%)]">
             <img
               src={heroWide}
