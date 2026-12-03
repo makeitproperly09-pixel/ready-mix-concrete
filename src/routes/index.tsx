@@ -79,7 +79,7 @@ function Index() {
               fetchPriority="high"
               width={1142}
               height={914}
-              className="hero-fade hidden size-full object-cover object-[60%_100%] lg:block"
+              className="hidden size-full object-cover object-[60%_100%] lg:block"
             />
           </div>
           <div className="container-x relative pt-11 pb-10 md:pt-20 md:pb-14 lg:max-w-none lg:px-[5%] lg:flex lg:min-h-[clamp(27rem,60svh,32rem)] lg:items-center lg:py-12">
@@ -107,9 +107,9 @@ function Index() {
             src={heroBg}
             alt=""
             aria-hidden="true"
-            width={1472}
-            height={1104}
-            className="hero-fade hero-blend -mt-14 block aspect-[4/3] w-full object-contain sm:-mt-20 lg:hidden"
+            width={1200}
+            height={900}
+            className="hero-blend -mt-14 block aspect-[4/3] w-full object-contain sm:-mt-20 lg:hidden"
           />
         </div>
 

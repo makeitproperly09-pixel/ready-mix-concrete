@@ -14,6 +14,8 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Header } from "../components/site/Header";
 import { Footer } from "../components/site/Footer";
+import heroPhone from "../assets/mixer_truck_silos.jpg";
+import heroWide from "../assets/mixer_truck_silos_wide.jpg";
 
 function NotFoundComponent() {
   return (
@@ -125,6 +127,11 @@ function RootShell({ children }: { children: ReactNode }) {
 }
 
 function RootComponent() {
+  // Fetch the home photo in the background on every page, so it is already there when the visitor opens Home.
+  useEffect(() => {
+    const img = new Image();
+    img.src = window.matchMedia("(min-width: 1024px)").matches ? heroWide : heroPhone;
+  }, []);
   const { queryClient } = Route.useRouteContext();
 
   return (
