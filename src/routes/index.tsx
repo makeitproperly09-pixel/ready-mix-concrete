@@ -305,7 +305,7 @@ function Index() {
       </LightSection>
 
       {/* Quote + contact */}
-      <section className="bg-sky-soft border-y border-border py-12 md:py-16">
+      <section className="bg-sky-soft border-t border-border py-12 md:py-16">
         <div className="container-x">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-16">
             <div>
