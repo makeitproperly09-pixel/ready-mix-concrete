@@ -65,7 +65,7 @@ function Contact() {
           </ul>
         </div>
       </section>
-      <section className="container-x mt-14 grid gap-10 pb-16 md:mt-16 md:pb-20 lg:grid-cols-[1.6fr_1fr] lg:gap-14">
+      <section className="container-x mt-14 grid gap-10 pb-28 md:mt-16 md:pb-32 lg:grid-cols-[1.6fr_1fr] lg:gap-14">
         <div className="min-w-0">
           <Eyebrow>What goes into your quote</Eyebrow>
           <h2 className="mt-4 text-2xl font-bold text-primary">Our mix for each grade</h2>

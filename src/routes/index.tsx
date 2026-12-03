@@ -10,6 +10,7 @@ import skyline from "@/assets/skyline.jpg";
 import lightBg from "@/assets/light_background.jpg";
 import { Eyebrow } from "@/components/site/PageHero";
 import { TruckBand } from "@/components/site/TruckBand";
+import { TouchBackdrop } from "@/components/site/TouchBackdrop";
 import { contact, locationUrl, pageHead, mailHref, telHref } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
@@ -305,7 +306,8 @@ function Index() {
       </LightSection>
 
       {/* Quote + contact */}
-      <section className="bg-sky-soft border-t border-border py-12 md:py-16">
+      <section className="relative isolate overflow-hidden border-t border-border pb-24 pt-12 md:pb-28 md:pt-16">
+        <TouchBackdrop />
         <div className="container-x">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-16">
             <div>

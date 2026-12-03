@@ -1,10 +1,12 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
+import { TouchBackdrop } from "./TouchBackdrop";
 
 // flush: sits directly under a full-width band, so no gap or second border line is needed.
 export function CtaBand({ showProducts = true, flush = false }: { showProducts?: boolean; flush?: boolean }) {
   return (
-    <section className={`bg-sky-soft py-12 md:py-14 ${flush ? "" : "mt-20 border-t border-border"}`}>
+    <section className={`relative isolate overflow-hidden pb-24 pt-12 md:pb-28 md:pt-14 ${flush ? "" : "mt-20 border-t border-border"}`}>
+      <TouchBackdrop />
       <div className="container-x grid gap-6 md:grid-cols-[1fr_auto] md:items-center md:gap-12">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-accent">Get in touch</p>

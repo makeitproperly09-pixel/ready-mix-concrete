@@ -5,8 +5,8 @@ import { contact, locationUrl, mailHref, navigation, telHref } from "@/lib/site"
 
 export function Footer() {
   return (
-    <footer className="relative border-t-2 border-accent bg-primary text-primary-foreground">
-      <div className="container-x grid gap-10 pb-10 pt-14 md:grid-cols-[1.3fr_1fr_1fr_1.2fr] md:gap-12">
+    <footer className="curve-top relative -mt-12 bg-primary text-primary-foreground">
+      <div className="container-x grid gap-10 pb-10 pt-20 md:grid-cols-[1.3fr_1fr_1fr_1.2fr] md:gap-12">
         <div>
           <img src={logo} alt="Shree Rama Ready Mix Concrete" width={1536} height={549} className="logo-3d h-20 w-auto" loading="lazy" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed opacity-80">

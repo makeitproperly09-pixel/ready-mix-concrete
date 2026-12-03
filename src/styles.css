@@ -188,6 +188,8 @@ body { font-family: var(--font-sans); }
 @utility hero-grain { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .15 0 0 0 0 .16 0 0 0 0 .2 .55 0 0 0 -.21'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); background-size: 220px 220px; }
 @utility hero-blend { mask-image: linear-gradient(to bottom, transparent 0%, black 42%); }
 @utility bg-sky-soft { background: linear-gradient(135deg, oklch(0.99 0.005 238) 0%, oklch(0.95 0.028 238) 100%); }
+@utility touch-wash { background: linear-gradient(90deg, oklch(0.985 0.008 238 / .95) 0%, oklch(0.955 0.028 238 / .88) 55%, oklch(0.93 0.04 238 / .74) 100%); @media (max-width: 767px) { background: linear-gradient(180deg, oklch(0.985 0.008 238 / .93) 0%, oklch(0.95 0.03 238 / .84) 100%); } }
+@utility curve-top { border-top-left-radius: 50% 3rem; border-top-right-radius: 50% 3rem; }
 @utility contact-line { display: inline-flex; align-items: center; gap: .625rem; color: var(--primary); text-underline-offset: 4px; &:hover { text-decoration: underline; } &:focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; border-radius: .25rem; } }
 @utility bg-hero { background: var(--gradient-hero); }
 @utility btn-accent { background: var(--accent); color: var(--accent-foreground); & .btn-chip { background: var(--primary); color: var(--primary-foreground); } &:hover { background: color-mix(in oklab, var(--accent) 88%, var(--primary)); } }
