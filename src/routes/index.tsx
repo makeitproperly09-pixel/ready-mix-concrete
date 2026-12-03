@@ -308,20 +308,39 @@ function Index() {
       <section className="container-x pt-20 md:pt-24">
         <div className="relative isolate overflow-hidden rounded-[2.5rem] p-8 text-primary-foreground shadow-lift md:p-16">
           <img src={skyline} alt="" loading="lazy" className="absolute inset-0 -z-10 h-full w-full object-cover" />
-          <div className="absolute inset-0 -z-10 bg-linear-to-r from-primary via-primary/90 to-primary/60" />
-          <div className="grid gap-10 lg:grid-cols-[1.2fr_1fr] lg:items-center">
+          <div className="absolute inset-0 -z-10 bg-linear-to-r from-primary via-primary/92 to-primary/78" />
+          <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-center lg:gap-16">
             <div>
-              <h2 className="text-[clamp(1.75rem,4.5vw,3rem)] font-bold leading-tight">Ready to start your project?</h2>
-              <p className="mt-4 max-w-xl opacity-85">Share your grade, quantity and site location — we'll plan the right mix and delivery schedule for you.</p>
+              <p className="inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.25em] text-accent"><span className="h-0.5 w-10 rounded-full bg-accent" />Get in touch</p>
+              <h2 className="mt-4 text-[clamp(1.75rem,4.5vw,3rem)] font-bold leading-tight">Ready to start your project?</h2>
+              <p className="mt-4 max-w-xl leading-relaxed opacity-85">Share your grade, quantity and site location — we'll plan the right mix and delivery schedule for you.</p>
               <Link to="/contact" className="btn btn-accent mt-8">Request a Quote <ArrowRight className="size-4" /></Link>
             </div>
-            <div className="grid gap-4">
+            <ul className="grid gap-3">
               {contact.phones.map((p) => (
-                <a key={p} href={telHref(p)} className="flex items-center gap-4 hover:text-accent"><Phone className="size-5 shrink-0 text-accent" />{p}</a>
+                <li key={p}>
+                  <a href={telHref(p)} className="contact-option">
+                    <span className="contact-option-icon"><Phone className="size-5" /></span>
+                    <span className="min-w-0"><span className="contact-option-label">Call us</span><span className="block font-display text-lg font-semibold">{p}</span></span>
+                    <ArrowRight className="contact-option-arrow size-4 shrink-0" />
+                  </a>
+                </li>
               ))}
-              <a href={mailHref} className="flex items-center gap-4 break-all hover:text-accent"><Mail className="size-5 shrink-0 text-accent" />{contact.email}</a>
-              <a href={locationUrl} target="_blank" rel="noopener noreferrer" className="flex items-center gap-4"><MapPin className="size-5 text-accent" />Our plant location <ArrowUpRight className="size-4" /></a>
-            </div>
+              <li>
+                <a href={mailHref} className="contact-option">
+                  <span className="contact-option-icon"><Mail className="size-5" /></span>
+                  <span className="min-w-0"><span className="contact-option-label">Email us</span><span className="block break-all font-display text-lg font-semibold">{contact.email}</span></span>
+                  <ArrowRight className="contact-option-arrow size-4 shrink-0" />
+                </a>
+              </li>
+              <li>
+                <a href={locationUrl} target="_blank" rel="noopener noreferrer" className="contact-option">
+                  <span className="contact-option-icon"><MapPin className="size-5" /></span>
+                  <span className="min-w-0"><span className="contact-option-label">Visit us</span><span className="block font-display text-lg font-semibold">Our plant on Google Maps</span></span>
+                  <ArrowUpRight className="contact-option-arrow size-4 shrink-0" />
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </section>

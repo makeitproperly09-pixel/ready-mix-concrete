@@ -55,11 +55,11 @@ function Contact() {
         </dl>
       </section>
       <section className="container-x grid gap-5 lg:grid-cols-2">
-        <div className="rounded-[2.5rem] bg-gradient-brand p-10 text-primary-foreground md:p-14">
-          <MapPin className="size-10 text-accent" />
-          <h2 className="mt-4 text-3xl font-bold">Visit our plant</h2>
-          <p className="mt-3 opacity-85">Open our location in Google Maps for directions to the Shree Rama batching plant.</p>
-          <a href={locationUrl} target="_blank" rel="noopener noreferrer" className="btn btn-accent mt-8">Open in Google Maps <ArrowUpRight className="size-4" /></a>
+        <div className="bg-sky-soft rounded-[2.5rem] border border-border p-10 md:p-14">
+          <span className="grid size-14 place-items-center rounded-2xl bg-card text-accent shadow-soft"><MapPin className="size-7" /></span>
+          <h2 className="mt-6 text-3xl font-bold text-primary">Visit our plant</h2>
+          <p className="mt-3 max-w-md leading-relaxed text-muted-foreground">Open our location in Google Maps for directions to the Shree Rama batching plant.</p>
+          <a href={locationUrl} target="_blank" rel="noopener noreferrer" className="btn btn-dark mt-8">Open in Google Maps <ArrowUpRight className="size-4" /></a>
         </div>
         <div className="card-soft p-10 md:p-14">
           <Eyebrow>For a fast quote</Eyebrow>

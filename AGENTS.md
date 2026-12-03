@@ -42,3 +42,4 @@ use the editor.
 - Mix-design figures and supply terms shown with the quote details live in src/lib/site.ts (mixDesign, supplyTerms); no prices or rates are published, because the owner wants them kept off the site.
 - The hero background (--gradient-hero in src/styles.css) is white fading to light sky blue that flows into the photo sky, because the owner found plain grey dull and rejected a yellow/warm tint; keep it light, never dark.
 - The hero carries no decorative shapes or patterns beside the heading on phones (only the gradient), because the owner rejected circles, dots and lines there and wants it simple and professional.
+- Contact rows inside dark boxes use the contact-option* utilities in src/styles.css (icon tile, small label, value, arrow) — restyle there; light info boxes use bg-sky-soft, because the owner wants the Visit our plant box very light, not dark.
