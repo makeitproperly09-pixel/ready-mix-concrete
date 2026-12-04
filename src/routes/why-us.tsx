@@ -6,7 +6,7 @@ import { CtaBand } from "@/components/site/CtaBand";
 import { pageHead } from "@/lib/site";
 
 export const Route = createFileRoute("/why-us")({
-  head: () => pageHead("Why Choose Us", "Why builders choose Shree Rama Ready Mix Concrete: tested quality, accurate batching, on-time delivery and expert support."),
+  head: () => pageHead("Why Choose Us", "Why builders choose Shree Rama Ready Mix Concrete: tested quality, accurate batching, on-time delivery and expert support in Mahabubnagar District and nearby areas.", "/why-us"),
   component: WhyUs,
 });
 

@@ -10,7 +10,7 @@ import { CtaBand } from "@/components/site/CtaBand";
 import { pageHead } from "@/lib/site";
 
 export const Route = createFileRoute("/projects")({
-  head: () => pageHead("Projects & Gallery", "The kinds of work Shree Rama Ready Mix Concrete supplies: homes, commercial buildings, multi-storey frames, industrial floors and concrete roads."),
+  head: () => pageHead("Projects & Gallery", "The kinds of work Shree Rama Ready Mix Concrete supplies: homes, commercial buildings, multi-storey frames, industrial floors and concrete roads in Mahabubnagar District and nearby areas.", "/projects"),
   component: Projects,
 });
 

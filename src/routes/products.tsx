@@ -6,7 +6,7 @@ import { CtaBand } from "@/components/site/CtaBand";
 import { grades, pageHead, services, specialties } from "@/lib/site";
 
 export const Route = createFileRoute("/products")({
-  head: () => pageHead("Our Products", "Ready-mix concrete grades M10 to M40, customised grades and specialty concretes, with concrete pumping, dispatch services and mix consultation."),
+  head: () => pageHead("Our Products", "Ready-mix concrete grades M10 to M40, customised grades and specialty concretes, with concrete pumping, dispatch services and mix consultation in Mahabubnagar District and nearby areas.", "/products"),
   component: Products,
 });
 

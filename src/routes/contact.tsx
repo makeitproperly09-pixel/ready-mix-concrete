@@ -5,7 +5,7 @@ import { PageHero, Eyebrow } from "@/components/site/PageHero";
 import { contact, locationUrl, mailHref, mixDesign, mixGrades, pageHead, supplyTerms, telHref } from "@/lib/site";
 
 export const Route = createFileRoute("/contact")({
-  head: () => pageHead("Contact Us", "Contact Shree Rama Ready Mix Concrete for quotes, grade advice and delivery scheduling. Find our plant on Google Maps."),
+  head: () => pageHead("Contact Us", "Contact Shree Rama Ready Mix Concrete for quotes, grade advice and delivery scheduling. Our plant is in Mahabubnagar District, Telangana — find it on Google Maps.", "/contact"),
   component: Contact,
 });
 

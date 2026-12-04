@@ -73,8 +73,34 @@ export const stats = [
   { value: "24×7", label: "Site support on request" },
 ];
 
-export function pageHead(title: string, description: string) {
-  const full = `${title} | Shree Rama Ready Mix Concrete`;
+// Owner-supplied Google listing wording. The business is based in Mahabubnagar District, Telangana.
+export const siteName = "Shree Rama Ready Mix Concrete";
+export const siteShortName = "Shree Rama RMC";
+export const baseLocation = "Mahabubnagar District, Telangana";
+export const homeTitle = `${siteName} | Quality RMC Supplier in Mahabubnagar District`;
+export const siteDescription =
+  "Shree Rama Ready Mix Concrete provides quality Ready Mix Concrete (RMC) services in Mahabubnagar District and nearby areas. Discover our concrete solutions, reliable service and timely delivery.";
+
+// What search engines read about the business: its name, where it is based and the area it serves.
+export const businessJsonLd = [
+  { "@context": "https://schema.org", "@type": "WebSite", name: siteName, alternateName: siteShortName },
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    name: siteName,
+    alternateName: siteShortName,
+    description: siteDescription,
+    telephone: contact.phones.map((p) => p.replace(/\s/g, "")),
+    email: contact.email,
+    address: { "@type": "PostalAddress", addressRegion: "Telangana", addressCountry: "IN" },
+    areaServed: `${baseLocation} and nearby areas`,
+    openingHours: "Mo-Su 00:00-23:59",
+    hasMap: locationUrl,
+  },
+];
+
+export function pageHead(title: string, description: string, path: string) {
+  const full = title.includes(siteName) ? title : `${title} | ${siteName}`;
   return {
     meta: [
       { title: full },
@@ -82,8 +108,9 @@ export function pageHead(title: string, description: string) {
       { property: "og:title", content: full },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
+      { property: "og:url", content: path },
       { name: "twitter:card", content: "summary_large_image" },
     ],
+    links: [{ rel: "canonical", href: path }],
   };
 }
-

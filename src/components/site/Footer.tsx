@@ -1,7 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import logo from "@/assets/shree-rama-footer-logo.png";
-import { contact, locationUrl, mailHref, navigation, telHref } from "@/lib/site";
+import { baseLocation, contact, locationUrl, mailHref, navigation, telHref } from "@/lib/site";
 
 export function Footer() {
   return (
@@ -10,7 +10,7 @@ export function Footer() {
         <div>
           <img src={logo} alt="Shree Rama Ready Mix Concrete" width={1536} height={549} className="logo-3d h-20 w-auto" loading="lazy" />
           <p className="mt-6 max-w-xs text-sm leading-relaxed opacity-80">
-            Quality ready-mix concrete, engineered mixes and dependable delivery for homes, businesses and infrastructure. We serve sites within Mahabubnagar district and the nearby areas.
+            Quality ready-mix concrete, engineered mixes and dependable delivery for homes, businesses and infrastructure. Based in {baseLocation}, we serve sites across the district and the nearby areas.
           </p>
         </div>
         <div>

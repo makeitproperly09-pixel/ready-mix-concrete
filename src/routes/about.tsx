@@ -7,7 +7,7 @@ import { CtaBand } from "@/components/site/CtaBand";
 import { pageHead } from "@/lib/site";
 
 export const Route = createFileRoute("/about")({
-  head: () => pageHead("About Us", "Learn about Shree Rama Ready Mix Concrete — our plant, quality process, mission and values."),
+  head: () => pageHead("About Us", "Learn about Shree Rama Ready Mix Concrete — our plant in Mahabubnagar District, Telangana, our quality process, mission and values.", "/about"),
   component: About,
 });
 

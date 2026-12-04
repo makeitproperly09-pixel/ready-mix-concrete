@@ -11,10 +11,13 @@ import lightBg from "@/assets/light_background.jpg";
 import { Eyebrow } from "@/components/site/PageHero";
 import { TruckBand } from "@/components/site/TruckBand";
 import { TouchBackdrop } from "@/components/site/TouchBackdrop";
-import { contact, locationUrl, pageHead, mailHref, telHref } from "@/lib/site";
+import { businessJsonLd, contact, homeTitle, locationUrl, pageHead, mailHref, siteDescription, telHref } from "@/lib/site";
 
 export const Route = createFileRoute("/")({
-  head: () => pageHead("Ready Mix Concrete in Mahabubnagar", "Shree Rama Ready Mix Concrete supplies quality-tested grades M10 to M40 and customised grades, with concrete pumping, dispatch services and mix consultation. Many projects completed across homes, commercial and infrastructure."),
+  head: () => ({
+    ...pageHead(homeTitle, siteDescription, "/"),
+    scripts: businessJsonLd.map((item) => ({ type: "application/ld+json", children: JSON.stringify(item) })),
+  }),
   component: Index,
 });
 
@@ -137,7 +140,7 @@ function Index() {
           <div>
             <Eyebrow>Where we deliver</Eyebrow>
             <h2 className="mt-4 text-[clamp(1.75rem,4vw,2.5rem)] font-bold leading-tight text-primary">Every kind of build, across Mahabubnagar.</h2>
-            <p className="mt-5 leading-relaxed text-muted-foreground">We supply ready-mix concrete for homes, commercial buildings, industrial floors and public works. All of our services are available to sites within Mahabubnagar district and the nearby areas around it.</p>
+            <p className="mt-5 leading-relaxed text-muted-foreground">We supply ready-mix concrete for homes, commercial buildings, industrial floors and public works. We are based in Mahabubnagar District, Telangana, and all of our services are available to sites within the district and the nearby areas around it.</p>
             <p className="mt-4 leading-relaxed text-muted-foreground">If your site is in or around Mahabubnagar, tell us where it is and we will confirm delivery and plan the pour with you.</p>
           </div>
           <dl className="divide-y divide-border border-y border-border">

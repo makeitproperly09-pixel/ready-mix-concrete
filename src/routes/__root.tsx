@@ -14,6 +14,7 @@ import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Header } from "../components/site/Header";
 import { Footer } from "../components/site/Footer";
+import { siteDescription, siteName } from "../lib/site";
 import heroPhone from "../assets/mixer_truck_silos.jpg";
 import heroWide from "../assets/mixer_truck_silos_wide.jpg";
 
@@ -85,14 +86,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Shree Rama Ready Mix Concrete" },
-      { name: "description", content: "Shree Rama Ready Mix Concrete — quality ready-mix concrete, concrete pumping and on-time delivery. Build Stronger. Build Better." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Shree Rama Ready Mix Concrete" },
-      { property: "og:description", content: "Shree Rama Ready Mix Concrete — quality ready-mix concrete, concrete pumping and on-time delivery. Build Stronger. Build Better." },
+      { title: siteName },
+      { name: "description", content: siteDescription },
+      { name: "author", content: siteName },
+      { property: "og:site_name", content: siteName },
+      { property: "og:title", content: siteName },
+      { property: "og:description", content: siteDescription },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
