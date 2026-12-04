@@ -3,10 +3,11 @@ import { ArrowRight, ArrowUpRight, Clock, Gem, Handshake, Mail, MapPin, Phone, Q
 import heroBg from "@/assets/mixer_truck_silos.jpg";
 import heroWide from "@/assets/mixer_truck_silos_wide.jpg";
 import pour from "@/assets/pour.jpg";
-import lab from "@/assets/lab.jpg";
 import slab from "@/assets/slab.jpg";
 import fleet from "@/assets/fleet.jpg";
 import skyline from "@/assets/skyline.jpg";
+import introPlant from "@/assets/intro_plant.jpg";
+import introPour from "@/assets/intro_pour.jpg";
 import lightBg from "@/assets/light_background.jpg";
 import { Eyebrow } from "@/components/site/PageHero";
 import { TruckBand } from "@/components/site/TruckBand";
@@ -159,8 +160,8 @@ function Index() {
       {/* Introduction */}
       <section className="container-x grid items-center gap-12 py-20 md:py-24 lg:grid-cols-2">
         <div className="grid grid-cols-2 gap-4">
-          <img src={pour} alt="Crew pouring concrete into a reinforced foundation" loading="lazy" className="aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
-          <img src={lab} alt="Engineer testing fresh concrete beside a mixer truck" loading="lazy" className="mt-10 aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
+          <img src={introPlant} alt="Batching plant with silos and a transit mixer" loading="lazy" width={900} height={1200} className="aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
+          <img src={introPour} alt="Crew placing pumped concrete on a reinforced slab" loading="lazy" width={900} height={1200} className="mt-10 aspect-[3/4] w-full rounded-[2rem] object-cover shadow-soft" />
         </div>
         <div>
           <Eyebrow>Company introduction</Eyebrow>
