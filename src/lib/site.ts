@@ -75,6 +75,8 @@ export const stats = [
 
 // Owner-supplied Google listing wording. The business is based in Mahabubnagar District, Telangana.
 export const siteName = "Shree Rama Ready Mix Concrete";
+// The owner's official address; pages are identified by it in search results.
+export const siteUrl = "https://www.shreeramareadymixconcrete.com";
 export const siteShortName = "Shree Rama RMC";
 export const baseLocation = "Mahabubnagar District, Telangana";
 export const homeTitle = `${siteName} | Quality RMC Supplier in Mahabubnagar District`;
@@ -83,12 +85,13 @@ export const siteDescription =
 
 // What search engines read about the business: its name, where it is based and the area it serves.
 export const businessJsonLd = [
-  { "@context": "https://schema.org", "@type": "WebSite", name: siteName, alternateName: siteShortName },
+  { "@context": "https://schema.org", "@type": "WebSite", name: siteName, alternateName: siteShortName, url: `${siteUrl}/` },
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: siteName,
     alternateName: siteShortName,
+    url: `${siteUrl}/`,
     description: siteDescription,
     telephone: contact.phones.map((p) => p.replace(/\s/g, "")),
     email: contact.email,
@@ -100,6 +103,7 @@ export const businessJsonLd = [
 ];
 
 export function pageHead(title: string, description: string, path: string) {
+  const url = `${siteUrl}${path}`;
   const full = title.includes(siteName) ? title : `${title} | ${siteName}`;
   return {
     meta: [
@@ -108,9 +112,9 @@ export function pageHead(title: string, description: string, path: string) {
       { property: "og:title", content: full },
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
-      { property: "og:url", content: path },
+      { property: "og:url", content: url },
       { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: path }],
+    links: [{ rel: "canonical", href: url }],
   };
 }
